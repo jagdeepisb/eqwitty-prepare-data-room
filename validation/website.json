@@ -1,7 +1,7 @@
 {
   "repository": "eqwitty-prepare-data-room",
-  "website_sha256": "9263628921da48155c0953cccf4137163878f77a33a5c365231be238b424d7b6",
-  "master_sha256": "8b009a1ef214baa367fb8bb9239d5c1815ae1aa691507998c406316642f2379b",
+  "website_sha256": "ac53919742a349228e75d1cab54aaf5eec3036b47febb2621130547c1befea4f",
+  "master_sha256": "9fe5ee4ed91ed250dee567100a1f837c2aa2d9bfd2dfe5e574d103c96754927d",
   "required": [
     "AGENTS.md",
     "README.md",
@@ -16,12 +16,12 @@
   ],
   "files_sha256": {
     "AGENTS.md": "5975aeafbfef4e3cc21b55d176c9cec26ad7a13e6e2092eebc956448f8ac1da6",
-    "README.md": "4dd2ba868a47cbc3c059b3bbf77c6f9235655034a76875baede7e4c3cf7ca02f",
-    "prompts/website.md": "9263628921da48155c0953cccf4137163878f77a33a5c365231be238b424d7b6",
-    "prompts/master.md": "8b009a1ef214baa367fb8bb9239d5c1815ae1aa691507998c406316642f2379b",
-    "methodology.md": "320eff92af59975b1cacc474f6c9a54711c7a6fc95286fd7748c182e6d992988",
-    "templates/decision-record.md": "74daa9a842572cef8fed261b2f0fa73592a1fb38586f0f348ae2d4beaab7a6ce",
-    "RELEASE.md": "d74c9756aa963212258f3995dfb482500106b75400932809b8455229416dc0bb",
+    "README.md": "cba50d9b30a50a444ff4e5849c0791023b46116e48fa4cdff54f2ba029283c25",
+    "prompts/website.md": "ac53919742a349228e75d1cab54aaf5eec3036b47febb2621130547c1befea4f",
+    "prompts/master.md": "9fe5ee4ed91ed250dee567100a1f837c2aa2d9bfd2dfe5e574d103c96754927d",
+    "methodology.md": "76d2bf5ce0b3459685bae9b298f640ac1081d166ad18bf710527b92998a1978d",
+    "templates/decision-record.md": "bb6bd851e0835c29a434f0460a70b0b511681c9ff710c6d56b4d2884235aac4b",
+    "RELEASE.md": "3ffc157d7804e3e29d4d2adac1cf1404f1380cd14637af76c005797f28c14cde",
     "catalogue.md": "efd38b6df8ba5c420a3bcab1cc032b9f149a7ff45d378718cddffbb57738c767",
     "review-cycle.md": "6203f124f1e0379c2f38818f2ac945b429f90258abe50fae7f15e925befa46e1",
     "templates/review-cycle.md": "04400b9d23ba935936dfee91686023d7fd4b99e752145f348621dc2229617e7a"

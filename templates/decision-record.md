@@ -76,3 +76,13 @@ Change only disposition, then only expiry. Revoke a current copy and combine pre
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+Build an editable folder hierarchy and file index. Include an evidence and gap register. Give each file version its own unique key, parent path, source locator, owner, cutoff, superseded key, current status, redaction review and recipient-specific authority. Validate every reference in both directions. Reject duplicates, missing targets, circular replacements, stale versions and conflicting rights. Report orphan files and unresolved requests. Inspect hidden sheets, comments, tracked changes, metadata and recoverable redacted content when accessible. Keep access withheld unless the exact derivative, recipient, purpose, expiry and approval all match. A role or job title alone provides no sharing authority.
+
+Folder | version key | replaces | source | claim | gap and owner | redaction check | authority and expiry | proposed recipient | hold reason
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

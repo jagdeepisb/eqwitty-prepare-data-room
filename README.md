@@ -12,7 +12,7 @@ Decide what you can substantiate, what to request next and which documents to wi
 
 **Resources** · [Methodology](methodology.md) · [Editable workpapers](templates/decision-record.md) · [Worked example](examples/worked-example.md)
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 **Prompts** · [Copy the complete master prompt](prompts/master.md)
 
@@ -23,7 +23,7 @@ Copy the [complete standalone prompt](prompts/master.md) into an authorized priv
 ```text
 Use the GitHub repository
 jagdeepisb/eqwitty-prepare-data-room.
-Pin one authorized exact revision.
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt.
 Read prompts/master.md and the files
 it names at that revision. List gaps.
 My decision, audience and cutoff:
@@ -68,3 +68,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Version and disclosure controls
+
+A signed approval covers copy A for one buyer. A revised copy B has a different fingerprint. Hold B until reviewed. Retire A when B supersedes it. An index entry never grants access.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.

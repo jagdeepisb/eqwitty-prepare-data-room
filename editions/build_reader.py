@@ -18,10 +18,13 @@ CHAPTERS = {
     "prompts/master.md": "prompt", "tools/README.md": "comparison",
     "examples/credit-comparison.json": "comparison-input", "examples/manifest.json": "manifest",
     "research/sources.md": "sources", "NOTICE.md": "rights",
+    "LICENSE.md": "licensing", "LICENSES/CC-BY-4.0.txt": "content-terms",
+    "LICENSES/MIT.txt": "code-terms",
     "assets/notices/SpaceGrotesk-OFL.txt": "display-font-terms",
     "assets/notices/DMSans-OFL.txt": "body-font-terms",
 }
-TITLES = {"comparison-input": "Credit comparison input", "manifest": "Example manifest",
+TITLES = {"content-terms": "CC BY 4.0", "code-terms": "MIT",
+          "comparison-input": "Credit comparison input", "manifest": "Example manifest",
           "display-font-terms": "Space Grotesk font notice", "body-font-terms": "DM Sans font notice"}
 
 
