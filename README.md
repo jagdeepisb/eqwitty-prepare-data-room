@@ -61,8 +61,10 @@ The [portable edition](editions/README.md) collects the methodology, examples, w
 
 Download and extract the repository first. Keep your completed work in a separate private folder. The examples are fictional. Review the evidence, timing and assumptions before relying on a conclusion.
 
-## Reuse
+## Licensing
 
-Original teaching material is available under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Original code is available under [MIT](LICENSES/MIT.txt). Eqwitty branding remains reserved. See the [licence scope](LICENSE.md) and [third-party notices](NOTICE.md).
+Original methodology, educational content, prompts and instructional templates use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Original code, scripts and automated tests use [MIT](LICENSES/MIT.txt). All rights reserved for Eqwitty branding, logos and visual identity. Fonts and other third-party material retain their own terms.
+
+See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
