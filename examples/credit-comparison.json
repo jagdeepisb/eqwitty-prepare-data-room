@@ -1,0 +1,66 @@
+{
+  "left": {
+    "scope": {
+      "entity": "Archive Press",
+      "period": "2034-03",
+      "basis": "posted service credit",
+      "population": "March ticket register",
+      "unit": "USD cents"
+    },
+    "source": "E11",
+    "rows": [
+      {
+        "key": "T1",
+        "locator": "E11/T1",
+        "amount": 1400
+      },
+      {
+        "key": "T2",
+        "locator": "E11/T2",
+        "amount": 700
+      },
+      {
+        "key": "T3",
+        "locator": "E11/T3",
+        "amount": 0
+      },
+      {
+        "key": "T4",
+        "locator": "E11/T4",
+        "amount": -100
+      }
+    ]
+  },
+  "right": {
+    "scope": {
+      "entity": "Archive Press",
+      "period": "2034-03",
+      "basis": "posted service credit",
+      "population": "March ticket register",
+      "unit": "USD cents"
+    },
+    "source": "E12",
+    "rows": [
+      {
+        "key": "T1",
+        "locator": "E12/T1",
+        "amount": 1100
+      },
+      {
+        "key": "T2",
+        "locator": "E12/T2",
+        "amount": 1000
+      },
+      {
+        "key": "T3",
+        "locator": "E12/T3",
+        "amount": 0
+      },
+      {
+        "key": "T4",
+        "locator": "E12/T4",
+        "amount": -100
+      }
+    ]
+  }
+}

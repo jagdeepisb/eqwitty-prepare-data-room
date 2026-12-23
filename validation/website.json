@@ -1,0 +1,29 @@
+{
+  "repository": "eqwitty-prepare-data-room",
+  "website_sha256": "93116c559b6391a25321a2a1884e3d1842cc53b5d36149385f2d0f967c5f94d0",
+  "master_sha256": "8b009a1ef214baa367fb8bb9239d5c1815ae1aa691507998c406316642f2379b",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "catalogue.md",
+    "review-cycle.md",
+    "templates/review-cycle.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "5975aeafbfef4e3cc21b55d176c9cec26ad7a13e6e2092eebc956448f8ac1da6",
+    "README.md": "fe8c4f37878d5e72c297d18fc05d13a38a0a5da534bd0a4d5c4c0856cbef50b0",
+    "prompts/website.md": "93116c559b6391a25321a2a1884e3d1842cc53b5d36149385f2d0f967c5f94d0",
+    "prompts/master.md": "8b009a1ef214baa367fb8bb9239d5c1815ae1aa691507998c406316642f2379b",
+    "methodology.md": "320eff92af59975b1cacc474f6c9a54711c7a6fc95286fd7748c182e6d992988",
+    "templates/decision-record.md": "74daa9a842572cef8fed261b2f0fa73592a1fb38586f0f348ae2d4beaab7a6ce",
+    "RELEASE.md": "d74c9756aa963212258f3995dfb482500106b75400932809b8455229416dc0bb",
+    "catalogue.md": "efd38b6df8ba5c420a3bcab1cc032b9f149a7ff45d378718cddffbb57738c767",
+    "review-cycle.md": "6203f124f1e0379c2f38818f2ac945b429f90258abe50fae7f15e925befa46e1",
+    "templates/review-cycle.md": "04400b9d23ba935936dfee91686023d7fd4b99e752145f348621dc2229617e7a"
+  }
+}

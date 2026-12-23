@@ -1,0 +1,145 @@
+{
+  "fictional": true,
+  "decision": "Can the operations owner propose the reviewed yield note to the named technical reader?",
+  "as_of": "2033-04-10T12:00:00Z",
+  "inventory": [
+    {
+      "id": "I01",
+      "parent": null,
+      "kind": "original",
+      "origin": "O01",
+      "identity": "immutable run log r3",
+      "locator": "process ledger / run 6",
+      "entity": "Sample Works",
+      "period": "2033-04-02",
+      "owner": "Operations lead",
+      "sensitivity": "internal",
+      "access": "internal review only",
+      "review": "excerpt only",
+      "metadata_snapshot": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "I02",
+      "parent": "I01",
+      "kind": "derivative",
+      "origin": "O01",
+      "identity": "locked note r1",
+      "locator": "staging / note 1",
+      "entity": "Sample Works",
+      "period": "2033-04-02",
+      "owner": "Operations lead",
+      "sensitivity": "restricted",
+      "access": "candidate only",
+      "review": "contents and metadata reviewed",
+      "metadata_snapshot": "properties snapshot m1; display name Run note",
+      "reviewed_at": "2033-04-09T12:00:00Z"
+    },
+    {
+      "id": "I03",
+      "parent": "I01",
+      "kind": "derivative",
+      "origin": "O01",
+      "identity": "locked note r2",
+      "locator": "staging / note 2",
+      "entity": "Sample Works",
+      "period": "2033-04-02",
+      "owner": "Operations lead",
+      "sensitivity": "restricted",
+      "access": "candidate only",
+      "review": "visible paragraph only",
+      "metadata_snapshot": null,
+      "reviewed_at": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01",
+      "item": "I01",
+      "origin": "O01",
+      "locator": "run 6 / final check / row 3",
+      "date": "2033-04-02",
+      "entity": "Sample Works",
+      "unit": "units",
+      "observation": "22 passed from 25 tested in this run",
+      "provenance": "one internally recorded run, no independent observation"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "evidence": [
+        "E01"
+      ],
+      "contrary": [],
+      "type": "calculation",
+      "support": "partial",
+      "claim": "Bench yield for run 6 was 88% on the supplied internal log.",
+      "formula": "22 / 25 × 100",
+      "limit": "one run, field yield and sustainable capacity unknown",
+      "reopen": "confirm repeated independent runs and traceability of all units"
+    }
+  ],
+  "requests": [
+    {
+      "id": "Q01",
+      "claim": "C01",
+      "owner": "Operations lead",
+      "due": "before any repeatability statement",
+      "status": "open",
+      "dependency": "consistent sampling protocol",
+      "criterion": "provide the full run population, failures and exclusions for comparable independent runs",
+      "consequence": "single-run result only"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "A01",
+      "item": "I02",
+      "version": "locked note r1",
+      "metadata": "properties snapshot m1; display name Run note",
+      "recipient": "technical reader B",
+      "purpose": "review one bench run",
+      "entity": "Sample Works",
+      "restrictions": "no onward sharing",
+      "authority": "owner delegation D1, scope one technical review",
+      "owner": "Operations lead",
+      "decision": "approved",
+      "review": "content, visible and hidden metadata rechecked on saved note; review log J01",
+      "reviewed_at": "2033-04-09T12:00:00Z",
+      "from": "2033-04-10T09:00:00Z",
+      "until": "2033-04-11T09:00:00Z",
+      "revoked_at": null
+    }
+  ],
+  "manifest": [
+    {
+      "id": "M01",
+      "claim": "C01",
+      "item": "I02",
+      "version": "locked note r1",
+      "metadata": "properties snapshot m1; display name Run note",
+      "recipient": "technical reader B",
+      "purpose": "review one bench run",
+      "entity": "Sample Works",
+      "restrictions": "no onward sharing",
+      "approval": "A01",
+      "disposition": "proposed for owner handoff",
+      "reason": "stipulated review and current scope match; owner must recheck and decide before use"
+    },
+    {
+      "id": "M02",
+      "claim": "C01",
+      "item": "I03",
+      "version": "locked note r2",
+      "metadata": null,
+      "recipient": "technical reader B",
+      "purpose": "review one bench run",
+      "entity": "Sample Works",
+      "restrictions": "no onward sharing",
+      "approval": null,
+      "disposition": "withheld",
+      "reason": "changed saved version, missing metadata inspection and no corresponding grant"
+    }
+  ]
+}
